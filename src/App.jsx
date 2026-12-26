@@ -60,10 +60,14 @@ const projects = [
     images: [
       {
         src: `${import.meta.env.BASE_URL}images/translation-workflow-1.png`,
+        loading: 'lazy',
+        decoding: 'async',
         caption: 'AI translation workflow'
       },
       {
         src: `${import.meta.env.BASE_URL}images/translation-workflow-2.png`,
+        loading: 'lazy',
+        decoding: 'async',
         caption: 'Automation dashboard'
       }
     ]
@@ -195,6 +199,8 @@ function App() {
             <div className="hero-orbit" />
             <img
               src={`${import.meta.env.BASE_URL}images/cherry-blossom-hero.png`}
+              fetchPriority='high'
+              decoding='async'
               alt="Cherry blossom inspired anime illustration"
             />
             <div className="art-caption">
