@@ -56,16 +56,18 @@ const projects = [
       'Automated publishing through the WordPress API',
       'Custom software to reduce repetitive manual tasks'
     ],
+    
     images: [
       {
-        src: '/images/translation-workflow-1.png',
+        src: `${import.meta.env.BASE_URL}images/translation-workflow-1.png`,
         caption: 'AI translation workflow'
       },
       {
-        src: '/images/translation-workflow-2.png',
+        src: `${import.meta.env.BASE_URL}images/translation-workflow-2.png`,
         caption: 'Automation dashboard'
       }
     ]
+
   }
 ]
 
@@ -165,7 +167,7 @@ function App() {
             <div className="hero-actions">
               <a
                 className="button button-primary"
-                href="/Chinenye-Precious-CV.pdf"
+               href={`${import.meta.env.BASE_URL}Chinenye-Precious-CV.pdf`}
                 download
               >
                 <Download size={16} /> Download CV
@@ -192,7 +194,7 @@ function App() {
           <div className="hero-art">
             <div className="hero-orbit" />
             <img
-              src="/images/cherry-blossom-hero.png"
+              src={`${import.meta.env.BASE_URL}images/cherry-blossom-hero.png`}
               alt="Cherry blossom inspired anime illustration"
             />
             <div className="art-caption">
